@@ -1,0 +1,115 @@
+.hero {
+  text-align: center;
+  padding: 120px 20px 100px;
+  background: linear-gradient(135deg, var(--hero-gradient-start), var(--hero-gradient-end));
+  color: var(--hero-text-color);
+  border-bottom-left-radius: 50% 6%;
+  border-bottom-right-radius: 50% 6%;
+  transition: background var(--transition), color var(--transition);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: var(--hero-text-color);
+  font-weight: 800;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  font-size: 1.2rem;
+  opacity: 0.95;
+  color: var(--hero-text-color);
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s ease;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn.primary {
+  background: var(--hero-btn-bg);
+  color: var(--hero-btn-text);
+  border: none;
+}
+
+.btn.secondary {
+  background: transparent;
+  border: 2px solid var(--hero-btn-bg);
+  color: var(--hero-text-color);
+}
+
+.btn.primary:hover,
+.btn.secondary:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+.problem, #features {
+  text-align: center;
+}
+.problem p {
+  max-width: 800px;
+  margin: 20px auto;
+  color: var(--color-muted);
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.feature {
+  background: var(--color-card-bg);
+  border-radius: var(--radius);
+  padding: 25px;
+  text-align: left;
+  transition: var(--transition);
+}
+
+.feature:hover {
+  background: var(--color-card-hover);
+  transform: translateY(-5px);
+}
+
+.feature h3 {
+  margin-bottom: 10px;
+  color: var(--color-primary);
+}
+
+.cta {
+  text-align: center;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  color: white;
+  padding: 100px 20px;
+  border-radius: var(--radius);
+  margin-top: 80px;
+  
+}
+
+.cta h2 {
+     color: var(--hero-text-color);
+}
+
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 0.95rem;
+  color: var(--color-muted);
+}
+footer a { color: var(--color-primary); margin: 0 10px; }
